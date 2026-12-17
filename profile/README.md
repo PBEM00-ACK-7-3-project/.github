@@ -1,4 +1,4 @@
-本项目面向 OPPO R17（PBEM00，Snapdragon 670 / SDM670 + PM660/PM660A），将设备的用户态与内核迁移到公开的 LineageOS 24.0（Android 17）与 Android Common Kernel `android18-7.3-lts`（Linux 7.3.1）。
+本项目面向 OPPO R17（PBEM00，Snapdragon 670 / SDM670 + PM660/PM660A），将设备的用户态与内核迁移到公开的 LineageOS 24.0（Android 17）与 Android Common Kernel `android18-7.3-lts`（Linux 7.3.x）。
 
 ## 最终目标
 
